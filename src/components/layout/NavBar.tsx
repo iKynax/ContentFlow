@@ -23,8 +23,7 @@ export function NavBar() {
     <nav className="fixed top-0 w-full z-50 glass-nav border-b border-border-default/50 transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2 relative">
-          <div className="w-6 h-6 bg-accent-primary rounded-sm" />
-          <span className="font-mono font-bold text-text-primary text-xl tracking-widest uppercase">ContentFlow</span>
+          <img src="/logo.png" alt="ContentFlow" className="h-10" />
           <span className="hidden lg:inline-flex absolute -top-5 -right-36 px-3 py-1 border border-accent-primary/30 bg-accent-primary/5 text-accent-primary text-[10px] font-mono tracking-widest uppercase items-center gap-1.5 whitespace-nowrap">
             <span className="w-1.5 h-1.5 rounded-full bg-accent-secondary relative">
               <span className="absolute inset-0 rounded-full bg-accent-secondary animate-pulse-dot" />

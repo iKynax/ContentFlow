@@ -19,9 +19,8 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           <div className="lg:col-span-1">
-            <Link to="/" className="flex items-center gap-2 mb-4">
-              <div className="w-6 h-6 bg-accent-primary" />
-              <span className="font-mono font-bold text-text-primary text-lg tracking-widest uppercase">ContentFlow OS</span>
+            <Link to="/" className="flex items-center gap-2 mb-6">
+              <img src="/logo.png" alt="ContentFlow" className="h-10" />
             </Link>
             <p className="text-text-secondary text-sm max-w-sm mb-6">
               AI-Powered Content Automation. Built in your environment, owned by you.
